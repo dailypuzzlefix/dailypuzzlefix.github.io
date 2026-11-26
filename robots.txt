@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dailypuzzlefix.github.io/sitemap.xml
